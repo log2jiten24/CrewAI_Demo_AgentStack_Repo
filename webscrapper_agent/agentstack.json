@@ -1,0 +1,11 @@
+{
+    "framework": "crewai",
+    "tools": [
+        "firecrawl"
+    ],
+    "default_model": "groq/deepseek-r1-distill-llama-70b",
+    "agentstack_version": "0.3.7",
+    "template": "webscrapper_agent",
+    "template_version": "4",
+    "use_git": false
+}

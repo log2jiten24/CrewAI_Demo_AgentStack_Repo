@@ -1,0 +1,19 @@
+[project]
+name = "webscrapper_agent"
+version = "0.0.1"
+description = ""
+authors = [
+    { name = "Name <Email>" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+dependencies = [
+    "agentstack[crewai]>=0.3.7",
+    "anthropic>=2.20.0",
+    "firecrawl-py>=1.6.4",
+    "opentelemetry-exporter-otlp-proto-http<1.45",
+]
+
+[tool.uv]
+override-dependencies = ["crewai>=1.15", "crewai-tools>=1.0", "litellm>=1.80", "tomli>=2.2.1"]

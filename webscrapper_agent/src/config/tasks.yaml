@@ -1,0 +1,16 @@
+summariser:
+  description: >-
+    Summarize the extracted information in a concise manner for the url - {https://www.domain.com.au/21-8-ashton-street-rockdale-nsw-2216-2021305996}
+    and save it in the folder named as output_summary_files
+  expected_output: >-
+    A concise summary of the extracted information in the mardown format for the url - {https://www.domain.com.au/21-8-ashton-street-rockdale-nsw-2216-2021305996}
+  agent: >-
+    summarizer
+scrapping:
+  description: >-
+    Scrape the webpages and extract the required information
+  expected_output: >-
+    The extracted information in markdown format in the form of a dictionary for the url - {https://www.domain.com.au/21-8-ashton-street-rockdale-nsw-2216-2021305996}
+    and save it in the folder named as output_markdown_files
+  agent: >-
+    scrapper
